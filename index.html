@@ -38,12 +38,25 @@
     .event{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:stretch}
     .event-main,.event-side{border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#1b1328,#100d18);padding:30px}
     .event-date{font-size:2.1rem;font-weight:900;letter-spacing:-.04em}.event-detail{color:var(--muted);margin:5px 0 20px}
-    .price{font-size:2.3rem;font-weight:900;color:#d5adff;margin:18px 0 3px}.price-caption{font-size:.82rem;color:var(--muted)}
+    .price{font-size:2.3rem;font-weight:900;color:#d5adff;margin:18px 0 3px}
+    .old-price{font-size:2.3rem;font-weight:900;color:#c5b9d7;text-decoration:line-through;margin-right:10px}
+    .new-price{font-size:2.3rem;font-weight:900;color:#d5adff}.price-caption{font-size:.82rem;color:var(--muted)}
     ul{padding-left:20px;color:#e5dcef}li{margin:9px 0}.verification{font-size:.87rem;color:#c9badb;border-left:2px solid var(--purple);padding-left:14px;margin-top:22px}
     .footer{padding:38px 0 55px;border-top:1px solid var(--line);color:#b9accb;font-size:.82rem}
     .footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer strong{color:white;letter-spacing:.12em}
     @media(max-width:760px){.hero{min-height:590px;border-radius:20px}.hero-content{padding:55px 25px}.grid{grid-template-columns:repeat(2,1fr)}.event{grid-template-columns:1fr}section{padding:62px 0}}
-    @media(max-width:420px){.wrap{width:min(100% - 28px,1100px)}.grid{grid-template-columns:1fr 1fr;gap:9px}.tile{padding:16px;min-height:160px}.nav-tag{font-size:.6rem}.brand{font-size:.75rem}.btn{width:100%}}
+    @media(max-width:420px){
+      .wrap{width:min(100% - 28px,1100px)}
+      .grid{grid-template-columns:1fr 1fr;gap:9px}
+      .tile{padding:16px;min-height:160px}
+      .nav-tag{font-size:.6rem}
+      .brand{font-size:.75rem}
+      .btn{width:100%}
+      .hero-meta{gap:8px}
+      .hero-meta .pill{font-size:.78rem;padding:8px 10px}
+      .hero-meta .pill:nth-child(1),
+      .hero-meta .pill:nth-child(2){white-space:nowrap;flex:0 0 auto}
+    }
   </style>
 </head>
 <body>
@@ -100,7 +113,7 @@
         <div class="event-main">
           <div class="event-date">19 DECEMBER 2026</div>
           <div class="event-detail">Saturday · 7 PM onwards<br>Big Pitcher, Sarjapur Road, Bengaluru</div>
-          <div class="price">₹1,999</div>
+          <div class="price"><span class="old-price">₹2,499</span><span class="new-price">₹1,999</span></div>
           <div class="price-caption">Per person · Event ticket</div>
         <a class="btn btn-primary" id="registerLink" href="upi://pay?pa=saiganapriya179-1@okhdfcbank&pn=Sai%20Gana%20Priya&am=1999.00&cu=INR&tn=Beyond%20The%20Scrubs%20BLR" target="_blank" rel="noopener">SECURE YOUR SPOT - PAY NOW ↗</a>
 <div class="price-caption">After successful payment, please complete the registration form below for verification.</div>
