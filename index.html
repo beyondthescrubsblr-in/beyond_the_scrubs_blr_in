@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="Beyond The Scrubs BLR — an exclusive doctors' social community. By doctors, for doctors.">
+  <title>Beyond The Scrubs BLR | By Doctors, For Doctors</title>
+  <style>
+    :root{--bg:#090711;--panel:#151020;--purple:#9b5cff;--pink:#ec4bdb;--text:#f8f4ff;--muted:#c5b9d7;--line:rgba(211,174,255,.2)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:16px}
+    .brand{font-size:.9rem;font-weight:900;letter-spacing:.16em}.brand span{color:#c69aff}
+    .nav-tag{font-size:.7rem;letter-spacing:.16em;color:#d8c6ef;border:1px solid var(--line);border-radius:999px;padding:7px 12px}
+    .hero{position:relative;isolation:isolate;overflow:hidden;border:1px solid var(--line);border-radius:28px;min-height:610px;display:flex;align-items:center;background:radial-gradient(ellipse at 80% 20%,rgba(158,73,255,.36),transparent 36%),radial-gradient(ellipse at 15% 85%,rgba(236,75,219,.2),transparent 38%),linear-gradient(135deg,#171025 0%,#090711 65%)}
+    .hero:before,.hero:after{content:"";position:absolute;z-index:-1;border-radius:50%;filter:blur(2px);pointer-events:none}
+    .hero:before{width:360px;height:360px;right:-100px;bottom:-130px;border:1px solid rgba(203,151,255,.3);box-shadow:0 0 80px rgba(155,92,255,.22),inset 0 0 70px rgba(155,92,255,.12)}
+    .hero:after{width:210px;height:210px;right:12%;top:12%;background:rgba(155,92,255,.08);box-shadow:0 0 90px 35px rgba(155,92,255,.12)}
+    .hero-content{max-width:760px;padding:76px 7%}
+    .eyebrow{color:#d7b8ff;font-size:.76rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase}
+    h1{font-size:clamp(3rem,8vw,6.7rem);line-height:.95;letter-spacing:-.065em;margin:22px 0}
+    h1 em{font-style:normal;color:#c08bff;text-shadow:0 0 34px rgba(174,106,255,.35)}
+    .sub{font-size:clamp(1rem,2.2vw,1.25rem);color:#e3d9ef;max-width:620px}
+    .hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0}.pill{border:1px solid var(--line);background:rgba(255,255,255,.045);border-radius:999px;padding:9px 14px;font-size:.82rem;color:#eee4fa}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:12px;padding:14px 22px;font-weight:850;font-size:.92rem;transition:.2s;border:1px solid transparent}
+    .btn-primary{background:linear-gradient(100deg,#9b5cff,#d14edc);color:white;box-shadow:0 8px 35px rgba(155,92,255,.25)}.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 42px rgba(155,92,255,.4)}
+    .btn-ghost{border-color:var(--line);background:rgba(255,255,255,.04)}.small-note{font-size:.78rem;color:#bbaecc;margin-top:15px}
+    section{padding:82px 0}.section-kicker{font-size:.72rem;color:#c69aff;font-weight:900;letter-spacing:.22em;text-transform:uppercase}
+    h2{font-size:clamp(2rem,4vw,3.4rem);letter-spacing:-.045em;line-height:1.05;margin:12px 0 18px}
+    .intro{max-width:760px;color:var(--muted);font-size:1.08rem}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+    .tile{background:linear-gradient(145deg,#1c1429,#100d18);border:1px solid var(--line);border-radius:18px;padding:23px;min-height:170px}
+    .tile .symbol{font-size:1.5rem}.tile h3{margin:14px 0 5px;font-size:1.05rem}.tile p{margin:0;color:var(--muted);font-size:.9rem}
+    .manifesto{background:linear-gradient(110deg,rgba(155,92,255,.13),rgba(236,75,219,.06));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .manifesto blockquote{font-size:clamp(1.6rem,4vw,3.1rem);line-height:1.15;letter-spacing:-.04em;margin:0;max-width:850px;font-weight:800}
+    .event{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:stretch}
+    .event-main,.event-side{border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#1b1328,#100d18);padding:30px}
+    .event-date{font-size:2.1rem;font-weight:900;letter-spacing:-.04em}.event-detail{color:var(--muted);margin:5px 0 20px}
+    .price{font-size:2.3rem;font-weight:900;color:#d5adff;margin:18px 0 3px}.price-caption{font-size:.82rem;color:var(--muted)}
+    ul{padding-left:20px;color:#e5dcef}li{margin:9px 0}.verification{font-size:.87rem;color:#c9badb;border-left:2px solid var(--purple);padding-left:14px;margin-top:22px}
+    .footer{padding:38px 0 55px;border-top:1px solid var(--line);color:#b9accb;font-size:.82rem}
+    .footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer strong{color:white;letter-spacing:.12em}
+    @media(max-width:760px){.hero{min-height:590px;border-radius:20px}.hero-content{padding:55px 25px}.grid{grid-template-columns:repeat(2,1fr)}.event{grid-template-columns:1fr}section{padding:62px 0}}
+    @media(max-width:420px){.wrap{width:min(100% - 28px,1100px)}.grid{grid-template-columns:1fr 1fr;gap:9px}.tile{padding:16px;min-height:160px}.nav-tag{font-size:.6rem}.brand{font-size:.75rem}.btn{width:100%}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#" aria-label="Beyond The Scrubs home">BEYOND <span>THE SCRUBS</span> BLR</a>
+    <div class="nav-tag">A DOCTORS-ONLY COMMUNITY</div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="hero" style="padding:0">
+        <div class="hero-content">
+          <div class="eyebrow">By doctors. For doctors.</div>
+          <h1>YOUR LIFE.<br><em>BEYOND</em><br>THE HOSPITAL.</h1>
+          <p class="sub">A little time away from the rounds, responsibilities and night shifts. Meet your people, make new connections and enjoy a night that’s all about you.</p>
+          <div class="hero-meta">
+            <span class="pill">19 December 2026</span>
+            <span class="pill">7 PM onwards</span>
+            <span class="pill">Big Pitcher, Sarjapur Road, Bangalore</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="#register">GET YOUR INVITATION ↗</a>
+            <a class="btn btn-ghost" href="#about">DISCOVER THE COMMUNITY</a>
+          </div>
+          <p class="small-note">Private event · Registration is subject to professional ID verification.</p>
+        </div>
+      </section>
+    </div>
+
+    <section id="about" class="wrap">
+      <div class="section-kicker">More than just a party</div>
+      <h2>Because life happens<br>BEYOND THE SCRUBS.</h2>
+      <p class="intro">Beyond The Scrubs BLR is an exclusive social community created by doctors, for doctors. We’re bringing together medical students and doctors across specialities, hospitals and colleges — creating a space to step away from hectic schedules, unwind, meet new people and build friendships beyond your usual circles.</p>
+      <div class="grid">
+        <article class="tile"><div class="symbol">♫</div><h3>Music & DJ nights</h3><p>Switch off from work mode and get into the moment.</p></article>
+        <article class="tile"><div class="symbol">✦</div><h3>New connections</h3><p>Meet people from different specialities and medical circles.</p></article>
+        <article class="tile"><div class="symbol">♡</div><h3>Food & conversations</h3><p>Good food, easy conversations and shared experiences.</p></article>
+        <article class="tile"><div class="symbol">✧</div><h3>Fun, your way</h3><p>Games, dancing, laughter and a well-deserved break.</p></article>
+      </div>
+    </section>
+
+    <section class="manifesto">
+      <div class="wrap">
+        <div class="section-kicker">A reminder</div>
+        <blockquote>“You spend your days taking care of everyone else. Here’s a night to take a little time for yourself.”</blockquote>
+      </div>
+    </section>
+
+    <section class="wrap" id="event">
+      <div class="section-kicker">The debut gathering</div>
+      <h2>DOCTORS’ NIGHT OUT</h2>
+      <p class="intro">One evening. New faces. Great energy. Memories outside the hospital walls.</p>
+      <div class="event" style="margin-top:30px">
+        <div class="event-main">
+          <div class="event-date">19 DECEMBER 2026</div>
+          <div class="event-detail">Saturday · 7 PM onwards<br>Bengaluru, Sarjapur Road</div>
+          <div class="pill" style="display:inline-block">Premium venue · Reveal coming soon</div>
+          <div class="price">₹1,999</div>
+          <div class="price-caption">Per person · Event ticket</div>
+        </div>
+        <div class="event-side">
+          <h3 style="margin-top:0">THE NIGHT INCLUDES</h3>
+          <ul>
+            <li>Unlimited food — veg & non-veg</li>
+            <li>Unlimited mocktails</li>
+            <li>Unlimited beer</li>
+            <li>DJ, music, games and dancing</li>
+            <li>Time to connect with doctors beyond your own circle</li>
+          </ul>
+          <p class="small-note">Hard liquor, if available, is at additional cost.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="manifesto" id="register">
+      <div class="wrap">
+        <div class="section-kicker">Your people. Your community. Your night.</div>
+        <h2>LEAVE THE SCRUBS.<br><span style="color:#c08bff">MAKE SOME MEMORIES.</span></h2>
+        <p class="intro">This is an exclusive gathering for doctors and medical students. To keep the community genuine and private, registration requires a valid medical or institutional ID and is subject to verification.</p>
+        <div class="actions">
+          <a class="btn btn-primary" id="registerLink" href="https://forms.gle/LcenttG3Zhtrdzp7A" target="_blank" rel="noopener">REGISTER YOUR INTEREST ↗</a>
+          <a class="btn btn-ghost" id="instagramLink" href="https://www.instagram.com/beyondthescrubs.blr?dmpr=MXd0d3RiZDQzZmVrdQ==" target="_blank" rel="noopener">FOLLOW US ON INSTAGRAM ↗</a>
+        </div>
+        <p class="verification">Please register only if you are a doctor or medical student. Submitting the form does not automatically confirm your entry; registrations are subject to ID verification and confirmation.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <div class="footer-row">
+      <div><strong>BEYOND THE SCRUBS BLR</strong><br>BY DOCTORS. FOR DOCTORS.</div>
+      <div>Careers are demanding. Life should be memorable, too.<br>© 2026 Beyond The Scrubs BLR</div>
+    </div>
+  </footer>
+</body>
+</html>
